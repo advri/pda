@@ -1,0 +1,12 @@
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+torch
+transformers
+datasets
+opacus
+peft
+sentence-transformers
+bitsandbytes>=0.46.1
